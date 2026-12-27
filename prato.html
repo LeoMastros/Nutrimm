@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Monte seu prato: comer bem não precisa ser sofrido | Nutrimm</title>
+    <meta name="description" content="Monte café da manhã, almoço, lanche, jantar e ceia com comida de verdade e troque o que você não gosta. Ideias da nutricionista Marilene Mouta." />
+    <link rel="canonical" href="https://nutrimm.com.br/prato.html" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <!-- Prévia do link no WhatsApp e nas redes sociais -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nutrimm" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://nutrimm.com.br/prato.html" />
+    <meta property="og:title" content="Monte seu prato: comer bem não precisa ser sofrido | Nutrimm" />
+    <meta property="og:description" content="Monte café da manhã, almoço, lanche, jantar e ceia com comida de verdade e troque o que você não gosta. Ideias da nutricionista Marilene Mouta." />
+    <meta property="og:image" content="https://nutrimm.com.br/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Logo da Nutrimm ao lado de desenhos de alimentos" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="preload" href="assets/fontes/gabarito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/estilo.css" />
+    <script src="assets/js/menu.js" defer></script>
+    <script src="assets/js/prato.js" defer></script>
+  </head>
+
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+      <div class="topo-linha">
+        <a class="logo" href="index.html"><img src="assets/img/logo.svg" alt="Nutrimm, página inicial" width="1052" height="228" /></a>
+        <nav class="menu" id="menu" aria-label="Principal">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="prato.html" aria-current="page">Monte seu prato</a></li>
+            <li><a href="dicas.html">Dicas</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+        <a class="botao" href="https://wa.me/5513981580421?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta.">Agendar</a>
+        <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="montar">
+        <div class="limite">
+          <div class="montar-topo">
+            <h1>Comer bem não precisa ser sofrido</h1>
+            <p class="abertura">
+              Tem pão na chapa, macarrão e bolo caseiro. Monte uma refeição com comida de verdade e troque o que você não gosta.
+            </p>
+          </div>
+          <div class="refeicoes" id="refeicoes" role="group" aria-label="Escolha a refeição"></div>
+          <noscript><p>Para montar o prato, ative o JavaScript do navegador.</p></noscript>
+          <div class="montagem">
+            <div class="mesa" id="mesa" role="group" aria-label="Sua mesa: toque em um alimento para trocar"></div>
+            <div class="mesa-acoes">
+              <button class="botao botao-escuro" type="button" id="sortear">Sortear outra combinação</button>
+              <p>Ou toque em um alimento para trocar</p>
+            </div>
+            <div class="cardapio" aria-live="polite">
+              <h2 id="cardapio-titulo">Almoço</h2>
+              <ul id="cardapio"></ul>
+              <p class="nota" id="aviso-refeicao" hidden></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao">
+        <div class="limite">
+          <div class="trocas-topo">
+            <h2>Não gosta de algum? Troque</h2>
+            <p>Só com as opções desta página, dá para montar <strong id="contagem">vários almoços diferentes</strong>.</p>
+          </div>
+          <div class="trocas" id="trocas"></div>
+          <p class="nota">
+            Grupos inspirados no <a href="https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf">Guia Alimentar para a População Brasileira (PDF)</a>, do Ministério da Saúde.
+          </p>
+        </div>
+      </section>
+
+      <section class="aviso">
+        <div class="limite">
+          <h2>E a quantidade certa para você?</h2>
+          <div class="leitura">
+            <p class="abertura">Isso se define na consulta, conhecendo a sua rotina, a sua saúde e os seus objetivos.</p>
+            <p>
+              Esta página dá ideias e não é um plano alimentar. Ela não considera alergias, doenças, remédios nem gravidez. Se você tem
+              alguma restrição, siga a orientação de quem acompanha a sua saúde.
+            </p>
+            <p><a class="botao" id="agendar-prato" href="https://wa.me/5513981580421?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta.">Agendar pelo WhatsApp</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="limite">
+        <div>
+          <img src="assets/img/logo-branco.svg" alt="Nutrimm" width="1052" height="228" />
+          <p>
+            <strong>Marilene Lopes Mouta Mastros</strong><br />
+            Nutricionista, CRN 22507
+          </p>
+        </div>
+        <address>
+          <p>
+            Rua Barão de Paranapiacaba, 233, <span class="junto">sala 605</span><br />
+            Encruzilhada, Santos – SP
+          </p>
+          <ul>
+            <li><a href="tel:+5513981580421">(13) 98158-0421</a></li>
+            <li><a href="mailto:marilenemmastros@gmail.com">marilenemmastros@gmail.com</a></li>
+          </ul>
+        </address>
+        <ul>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="contato.html">Contato e localização</a></li>
+          <li><a href="etica.html">Ética e privacidade</a></li>
+        </ul>
+        <div class="rodape-fim">
+          <p>O conteúdo deste site é educativo e não substitui a consulta com nutricionista ou médico.</p>
+          <p>Textos e ilustrações feitos com apoio de inteligência artificial. <a href="etica.html#ia">Saiba como</a></p>
+          <p>&copy; 2027 Nutrimm</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

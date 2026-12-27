@@ -2,126 +2,204 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dicas de Nutrição - NUTRIMM</title>
-    <link rel="stylesheet" href="styles/global.css" />
-    <link rel="stylesheet" href="styles/dicas.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Dez passos para comer melhor, IMC e água | Nutrimm</title>
+    <meta name="description" content="Dez passos para uma alimentação adequada e saudável, com base no Guia Alimentar para a População Brasileira, e calculadoras educativas de IMC e água." />
+    <link rel="canonical" href="https://nutrimm.com.br/dicas.html" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <!-- Prévia do link no WhatsApp e nas redes sociais -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nutrimm" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://nutrimm.com.br/dicas.html" />
+    <meta property="og:title" content="Dez passos para comer melhor, IMC e água | Nutrimm" />
+    <meta property="og:description" content="Dez passos para uma alimentação adequada e saudável, com base no Guia Alimentar para a População Brasileira, e calculadoras educativas de IMC e água." />
+    <meta property="og:image" content="https://nutrimm.com.br/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Logo da Nutrimm ao lado de desenhos de alimentos" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="preload" href="assets/fontes/gabarito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/estilo.css" />
+    <script src="assets/js/menu.js" defer></script>
+    <script src="assets/js/calculadoras.js" defer></script>
   </head>
 
   <body>
-    <header class="cabecalho">
-      <img
-        class="cabecalho-logo"
-        src="Imagens/nutrimm.png"
-        alt="Logo Nutrimm"
-      />
-      <div class="cabecalho-info">
-        <h1 class="cabecalho-contato">
-          <center>Marilene Lopes Mouta Mastros</center>
-        </h1>
-        <h2 class="cabecalho-contato">
-          Tel: (13) 98158-0421 | Email: marilenemmastros@gmail.com
-        </h2>
-        <p class="cabecalho-slogan">
-          Cuide da sua saúde com dicas e informações sobre alimentação saudável.
-        </p>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+      <div class="topo-linha">
+        <a class="logo" href="index.html"><img src="assets/img/logo.svg" alt="Nutrimm, página inicial" width="1052" height="228" /></a>
+        <nav class="menu" id="menu" aria-label="Principal">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="prato.html">Monte seu prato</a></li>
+            <li><a href="dicas.html" aria-current="page">Dicas</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+        <a class="botao" href="https://wa.me/5513981580421?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta.">Agendar</a>
+        <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
       </div>
     </header>
 
-    <nav class="menu-principal">
-      <a class="menu-link" href="index.html">Início</a>
-      <a class="menu-link" href="sobree.html">Sobre</a>
-      <a class="menu-link" href="servicos.html">Serviços</a>
-      <a class="menu-link link-ativo" href="dicas.html">Dicas</a>
-      <a class="menu-link" href="Historia.html">História</a>
-      <a class="menu-link" href="contato.html">Contato</a>
-      <a class="menu-link" href="localizacao.html">Localização</a>
-    </nav>
-
-    <main class="conteudo-dicas">
-      <script src="scripts/dicas.js"></script>
-      <section class="secao-passos">
-      <h1 class="fonte">Descubra seu IMC e quanto de Água deve tomar no Dia:</h1>
-      <div class="container-calculadoras">
-        <div class="card">
-          <h2>IMC:</h2>
-          <input type="number" id="peso" placeholder="Peso (ex: 70)" />
-          <input type="number" id="altura" placeholder="Altura (ex: 1.75)" />
-          <button class="botao-calcular" onclick="calcularIMC()">Calcular</button>
-          <p id="resultado""></p>
+    <main id="conteudo">
+      <section class="cabeca" style="--fundo: var(--curcuma)">
+        <div class="cabeca-texto">
+          <h1>Dez passos para comer melhor no dia a dia</h1>
+          <p class="abertura">Adaptados do Guia Alimentar para a População Brasileira, do Ministério da Saúde.</p>
         </div>
-
-        <div class="card">
-          <h2>Agua por dia:</h2>
-          <input type="number" id="pesoAgua" placeholder="Peso (ex: 70)" />
-          <button class="botao-calcular" onclick="calcularAgua()">Calcular</button>
-          <p id="Camporesultado"></p>
+        <div class="cabeca-azulejos">
+          <span class="quadro"><img src="assets/img/alimentos/arroz.svg" alt="" width="200" height="200" /></span>
+          <span class="quadro"><img src="assets/img/alimentos/feijao.svg" alt="" width="200" height="200" /></span>
+          <span class="quadro"><img src="assets/img/alimentos/uva.svg" alt="" width="200" height="200" /></span>
+          <span class="quadro"><img src="assets/img/alimentos/maca.svg" alt="" width="200" height="200" /></span>
+          <span class="quadro"><img src="assets/img/alimentos/melancia.svg" alt="" width="200" height="200" /></span>
+          <span class="quadro"><img src="assets/img/alimentos/cenoura.svg" alt="" width="200" height="200" /></span>
         </div>
-      </div>
-        <h2 class="titulo-principal">
-          10 Passos para uma Alimentação Saudável
-        </h2>
-        <p class="descricao-inicial">
-          Confira algumas recomendações fundamentais baseadas em evidências
-          científicas para garantir mais qualidade de vida, saúde e prazer nas
-          suas refeições:
-        </p>
+      </section>
 
-        <div class="lista-passos">
-          <p class="item-dica">
-            <strong><b>Base natural:</b></strong> Faça de alimentos frescos e
-            <em>in natura</em> (frutas, vegetais, grãos, carnes e ovos) a base
-            do seu prato.
+      <section class="secao">
+        <div class="limite">
+          <h2>Comece por um, no seu tempo</h2>
+          <ol class="passos">
+            <li>
+              <h3>Faça da comida de verdade a sua base</h3>
+              <p>Alimentos in natura ou minimamente processados, em grande variedade e principalmente de origem vegetal: frutas, legumes, verduras, grãos e raízes.</p>
+            </li>
+            <li>
+              <h3>Use óleo, sal e açúcar com moderação</h3>
+              <p>Em pequenas quantidades, eles temperam e dão sabor sem tomar conta da refeição.</p>
+            </li>
+            <li>
+              <h3>Limite os alimentos processados</h3>
+              <p>Queijos, pães e conservas acompanham bem uma refeição, mas não precisam ser a refeição.</p>
+            </li>
+            <li>
+              <h3>Evite os ultraprocessados</h3>
+              <p>Refrigerante, biscoito recheado e macarrão instantâneo são exemplos. A lista de ingredientes longa ajuda a reconhecer.</p>
+            </li>
+            <li>
+              <h3>Coma com regularidade e atenção</h3>
+              <p>Sem celular nem televisão, fica mais fácil perceber o sabor e a hora em que a fome passou.</p>
+            </li>
+            <li>
+              <h3>Coma em companhia, sempre que der</h3>
+              <p>Dividir a mesa aproxima as pessoas e deixa a refeição mais calma.</p>
+            </li>
+            <li>
+              <h3>Compre em feiras e mercados de bairro</h3>
+              <p>Dê preferência aos lugares com variedade de alimentos frescos e da estação.</p>
+            </li>
+            <li>
+              <h3>Cozinhe e divida o que você sabe</h3>
+              <p>Quem prepara a própria comida escolhe o que entra nela. Se você já cozinha, ensine alguém de casa.</p>
+            </li>
+            <li>
+              <h3>Planeje o tempo da comida</h3>
+              <p>Organizar a despensa e o cardápio da semana evita decidir tudo na hora do cansaço.</p>
+            </li>
+            <li>
+              <h3>Desconfie da propaganda</h3>
+              <p>Palavras como “fit” e “natural” na embalagem não dizem tudo. Leia o rótulo antes de escolher.</p>
+            </li>
+          </ol>
+          <p class="nota">
+            Fonte: Ministério da Saúde, <a href="https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf">Guia Alimentar para a População Brasileira, 2ª edição, 2014 (PDF)</a>.
           </p>
-          <p class="item-dica">
-            <strong><b>Moderação nos temperos:</b></strong> Use óleos, gorduras, sal e
-            açúcar em pequenas quantidades apenas para dar sabor.
-          </p>
-          <p class="item-dica">
-            <strong><b>Limite os processados:</b></strong> Queijos, pães artesanais e
-            conservas são ótimos complementos, mas não devem ser a refeição
-            principal.
-          </p>
-          <p class="item-dica">
-            <strong><b>Evite ultraprocessados:</b></strong> Fuja de produtos de pacote
-            cheios de aditivos artificiais (refrigerantes, biscoitos, macarrão
-            instantâneo).
-          </p>
-          <p class="item-dica">
-            <strong><b>Atenção plena (Mindful Eating):</b></strong> Coma sem distrações
-            (sem celular ou TV) para o cérebro registrar a refeição e perceber a
-            saciedade.
-          </p>
-          <p class="item-dica">
-            <strong><b>Coma em companhia:</b></strong> Dividir a mesa com outras
-            pessoas reduz a ansiedade, traz conexão e faz você comer mais
-            devagar.
-          </p>
-          <p class="item-dica">
-            <strong><b>Compre em feiras:</b></strong> Priorize locais com alimentos
-            frescos, da estação e menos embalados.
-          </p>
-          <p class="item-dica">
-            <strong><b>Vá para a cozinha:</b></strong> Preparar a própria comida
-            garante o controle total sobre a qualidade do que você ingere.
-          </p>
-          <p class="item-dica">
-            <strong><b>Planeje-se:</b></strong> Organize sua despensa e seu cardápio
-            semanal para não cair na armadilha do delivery por puro cansaço.
-          </p>
-          <p class="item-dica">
-            <strong><b>Leia os rótulos:</b></strong> Seja crítico com o marketing; não
-            se engane com embalagens que dizem ser "fit", mas têm ingredientes
-            estranhos.
-          </p>
+        </div>
+      </section>
+
+      <section class="calculos secao">
+        <div class="limite">
+          <div class="calculos-topo">
+            <h2>Duas contas para ter uma ideia</h2>
+            <p>
+              Servem para adultos e são só um ponto de partida, não um diagnóstico. Se números sobre peso fazem mal a você, pode pular
+              esta parte.
+            </p>
+          </div>
+          <div class="duas">
+            <div>
+              <h3>Índice de massa corporal (IMC)</h3>
+              <form id="form-imc" novalidate>
+                <div class="campos">
+                  <div class="campo">
+                    <label for="peso">Peso, em kg</label>
+                    <input id="peso" inputmode="decimal" autocomplete="off" placeholder="70" />
+                  </div>
+                  <div class="campo">
+                    <label for="altura">Altura, em metros</label>
+                    <input id="altura" inputmode="decimal" autocomplete="off" placeholder="1,65" />
+                  </div>
+                  <button class="botao botao-escuro" type="submit">Calcular IMC</button>
+                </div>
+              </form>
+              <div class="resultado" id="resultado-imc" aria-live="polite"></div>
+              <p class="nota">
+                Faixas da Organização Mundial da Saúde para adultos. O IMC não separa músculo de gordura e não vale da mesma forma para
+                crianças, adolescentes, gestantes, idosos e atletas.
+              </p>
+            </div>
+            <div>
+              <h3>Água por dia</h3>
+              <form id="form-agua" novalidate>
+                <div class="campos">
+                  <div class="campo">
+                    <label for="peso-agua">Peso, em kg</label>
+                    <input id="peso-agua" inputmode="decimal" autocomplete="off" placeholder="70" />
+                  </div>
+                  <button class="botao botao-escuro" type="submit">Calcular água</button>
+                </div>
+              </form>
+              <div class="resultado" id="resultado-agua" aria-live="polite"></div>
+              <p class="nota">
+                A necessidade muda com o calor, a atividade física e a alimentação. Quem tem doença nos rins ou no coração deve seguir a
+                quantidade indicada pelo médico.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="rodape">
-      <p>&copy; 2026 Nutrimm. Todos os direitos reservados.</p>
+      <div class="limite">
+        <div>
+          <img src="assets/img/logo-branco.svg" alt="Nutrimm" width="1052" height="228" />
+          <p>
+            <strong>Marilene Lopes Mouta Mastros</strong><br />
+            Nutricionista, CRN 22507
+          </p>
+        </div>
+        <address>
+          <p>
+            Rua Barão de Paranapiacaba, 233, <span class="junto">sala 605</span><br />
+            Encruzilhada, Santos – SP
+          </p>
+          <ul>
+            <li><a href="tel:+5513981580421">(13) 98158-0421</a></li>
+            <li><a href="mailto:marilenemmastros@gmail.com">marilenemmastros@gmail.com</a></li>
+          </ul>
+        </address>
+        <ul>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="contato.html">Contato e localização</a></li>
+          <li><a href="etica.html">Ética e privacidade</a></li>
+        </ul>
+        <div class="rodape-fim">
+          <p>O conteúdo deste site é educativo e não substitui a consulta com nutricionista ou médico.</p>
+          <p>Textos e ilustrações feitos com apoio de inteligência artificial. <a href="etica.html#ia">Saiba como</a></p>
+          <p>&copy; 2027 Nutrimm</p>
+        </div>
+      </div>
     </footer>
-
-    <script src="scripts/index.js"></script>
   </body>
 </html>
