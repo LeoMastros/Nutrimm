@@ -318,7 +318,24 @@ function desenhar(g) {
     const marcada = o === escolhas[atual][g];
     rotulo.classList.toggle("marcada", marcada);
     rotulo.querySelector("input").checked = marcada;
+    if (marcada) {
+      mostrarNaFila(rotulo);
+    }
   });
+}
+
+// No celular as opções ficam em fila: rola a fila até a opção marcada, sem mexer na página
+function mostrarNaFila(rotulo) {
+  const fila = rotulo.parentElement;
+  const areaDaFila = fila.getBoundingClientRect();
+  const areaDaOpcao = rotulo.getBoundingClientRect();
+  const margem = parseFloat(getComputedStyle(fila).paddingLeft);
+
+  if (areaDaOpcao.left < areaDaFila.left + margem) {
+    fila.scrollLeft -= areaDaFila.left + margem - areaDaOpcao.left;
+  } else if (areaDaOpcao.right > areaDaFila.right - margem) {
+    fila.scrollLeft += areaDaOpcao.right - (areaDaFila.right - margem);
+  }
 }
 
 function trocar(g, novaOpcao) {
@@ -352,8 +369,8 @@ function escreverCardapio() {
   agendar.href = `https://wa.me/5513981580421?text=${encodeURIComponent(mensagem)}`;
 }
 
-// Sorteia uma combinação diferente da que está na tela
-document.querySelector("#sortear").addEventListener("click", () => {
+// Mostra uma combinação diferente da que está na tela
+document.querySelector("#outra-combinacao").addEventListener("click", () => {
   REFEICOES[atual].grupos.forEach((grupo, g) => {
     const passo = 1 + Math.floor(Math.random() * (grupo.opcoes.length - 1));
     trocar(g, (escolhas[atual][g] + passo) % grupo.opcoes.length);

@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Nutrimm: nutricionista em Santos, Marilene Mouta</title>
-    <meta name="description" content="Atendimento nutricional individualizado em Santos, da infância à terceira idade, com a nutricionista Marilene Lopes Mouta Mastros, CRN 22507." />
+    <meta name="description" content="Atendimento nutricional individualizado em Santos, da infância à terceira idade, com a nutricionista Marilene Lopes Mouta Mastros, CRN-3 22507." />
     <link rel="canonical" href="https://nutrimm.com.br/" />
     <meta name="theme-color" content="#ffffff" />
 
@@ -14,7 +14,7 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:url" content="https://nutrimm.com.br/" />
     <meta property="og:title" content="Nutrimm: nutricionista em Santos, Marilene Mouta" />
-    <meta property="og:description" content="Atendimento nutricional individualizado em Santos, da infância à terceira idade, com a nutricionista Marilene Lopes Mouta Mastros, CRN 22507." />
+    <meta property="og:description" content="Atendimento nutricional individualizado em Santos, da infância à terceira idade, com a nutricionista Marilene Lopes Mouta Mastros, CRN-3 22507." />
     <meta property="og:image" content="https://nutrimm.com.br/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -31,8 +31,11 @@
       {
         "@context": "https://schema.org",
         "@type": "MedicalBusiness",
+        "@id": "https://nutrimm.com.br/#consultorio",
         "name": "Nutrimm",
+        "description": "Consultório de nutrição em Santos, com atendimento individualizado da infância à terceira idade.",
         "url": "https://nutrimm.com.br/",
+        "logo": "https://nutrimm.com.br/favicon.png",
         "image": "https://nutrimm.com.br/og-image.png",
         "telephone": "+55 13 98158-0421",
         "email": "marilenemmastros@gmail.com",
@@ -44,11 +47,14 @@
           "postalCode": "11050-251",
           "addressCountry": "BR"
         },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=R.%20Bar%C3%A3o%20de%20Paranapiacaba%2C%20233%20-%20Encruzilhada%2C%20Santos%20-%20SP%2C%2011050-251",
+        "areaServed": { "@type": "City", "name": "Santos" },
         "employee": {
           "@type": "Person",
+          "@id": "https://nutrimm.com.br/sobre.html#marilene",
           "name": "Marilene Lopes Mouta Mastros",
           "jobTitle": "Nutricionista",
-          "identifier": "CRN 22507"
+          "identifier": "CRN-3 22507"
         }
       }
     </script>
@@ -78,20 +84,20 @@
     <main id="conteudo">
       <section class="capa">
         <div class="capa-texto">
-          <h1>Alimentação que se adapta à sua rotina, e não o contrário</h1>
+          <h1><span class="chapeu">Nutricionista em Santos</span> Alimentação que se adapta à sua rotina, e não o contrário</h1>
           <p class="abertura">Atendimento nutricional individualizado em Santos, da infância à terceira idade.</p>
           <div class="capa-acoes">
             <a class="botao" href="https://wa.me/5513981580421?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20consulta.">Agendar pelo WhatsApp</a>
             <a href="servicos.html">Conhecer os serviços</a>
           </div>
-          <p class="identidade"><strong>Marilene Lopes Mouta Mastros</strong> Nutricionista, CRN 22507</p>
+          <p class="identidade"><strong>Marilene Lopes Mouta Mastros</strong> Nutricionista, CRN-3 22507</p>
         </div>
 
         <!-- Painel de azulejos: tocar em um alimento mostra uma dica de cozinha -->
         <div class="painel" role="group" aria-label="Painel de alimentos com dicas de cozinha">
           <div class="painel-legenda" aria-live="polite">
             <p class="painel-convite">Toque em um alimento</p>
-            <h2 id="painel-nome">Feijão</h2>
+            <p class="painel-nome" id="painel-nome">Feijão</p>
             <p id="painel-dica">Deixe de molho antes de cozinhar e congele em porções para a semana.</p>
           </div>
           <button class="azulejo" type="button" aria-pressed="false" data-nome="Abacate" data-dica="Espere amadurecer fora da geladeira. Depois de maduro, guarde no frio para durar mais.">
@@ -145,6 +151,47 @@
         </div>
       </section>
 
+      <section class="secao">
+        <div class="limite">
+          <div class="areas-topo">
+            <h2>Em que a consulta pode ajudar</h2>
+          </div>
+          <ul class="areas">
+            <li class="area">
+              <img src="assets/img/alimentos/folhas.svg" alt="" width="200" height="200" loading="lazy" />
+              <h3><a href="nutricao-comportamental.html">Nutrição comportamental</a></h3>
+              <p>Fome, saciedade e a sua relação com a comida.</p>
+            </li>
+            <li class="area">
+              <img src="assets/img/alimentos/banana.svg" alt="" width="200" height="200" loading="lazy" />
+              <h3><a href="nutricao-infantil.html">Crianças e adolescentes</a></h3>
+              <p>Alimentação durante o crescimento, junto com a família.</p>
+            </li>
+            <li class="area">
+              <img src="assets/img/alimentos/roma.svg" alt="" width="200" height="200" loading="lazy" />
+              <h3><a href="nutricao-gestacao.html">Gestação</a></h3>
+              <p>Orientação alimentar somada ao acompanhamento pré-natal.</p>
+            </li>
+            <li class="area">
+              <img src="assets/img/alimentos/laranja.svg" alt="" width="200" height="200" loading="lazy" />
+              <h3><a href="emagrecimento.html">Obesidade e emagrecimento</a></h3>
+              <p>Plano individualizado, sem dietas extremas e sem promessa de peso ou de prazo.</p>
+            </li>
+            <li class="area">
+              <img src="assets/img/alimentos/peixe.svg" alt="" width="200" height="200" loading="lazy" />
+              <h3><a href="nutricao-esportiva.html">Nutrição esportiva</a></h3>
+              <p>Alimentação ajustada ao treino e à rotina.</p>
+            </li>
+            <li class="area">
+              <img src="assets/img/alimentos/maca.svg" alt="" width="200" height="200" loading="lazy" />
+              <h3><a href="bioimpedancia.html">Avaliação e bioimpedância</a></h3>
+              <p>Medidas corporais e exame de composição corporal.</p>
+            </li>
+          </ul>
+          <p><a class="link" href="servicos.html">Ver todos os serviços</a></p>
+        </div>
+      </section>
+
       <section class="filosofia">
         <div class="limite">
           <div class="filosofia-texto">
@@ -153,7 +200,7 @@
               É o que chamamos de comer normal. A nutrição comportamental ajuda a reconhecer esses sinais, com comida de verdade
               e sem dietas extremas.
             </p>
-            <p><a href="sobre.html">Como a Nutrimm trabalha</a></p>
+            <p><a class="link" href="sobre.html">Como a Nutrimm trabalha</a></p>
           </div>
           <div class="arcos">
             <img src="assets/img/feira-roma-e-brocolis.webp" alt="Romã, cúrcuma e brócolis sobre uma bancada" width="376" height="501" loading="lazy" />
@@ -176,36 +223,6 @@
           <h2>Comer bem não precisa ser sofrido</h2>
           <p class="abertura">Monte do café da manhã à ceia com comida gostosa e troque o que você não gosta.</p>
           <a class="botao" href="prato.html">Montar meu prato</a>
-        </div>
-      </section>
-
-      <section class="secao">
-        <div class="limite">
-          <div class="areas-topo">
-            <h2>Em que a consulta pode ajudar</h2>
-          </div>
-          <ul class="areas">
-            <li class="area">
-              <img src="assets/img/alimentos/banana.svg" alt="" width="200" height="200" />
-              <h3><a href="servicos.html#fases">Fases da vida</a></h3>
-              <p>Infância e adolescência, gestação, vida adulta e terceira idade.</p>
-            </li>
-            <li class="area">
-              <img src="assets/img/alimentos/folhas.svg" alt="" width="200" height="200" />
-              <h3><a href="servicos.html#comportamento">Relação com a comida</a></h3>
-              <p>Nutrição comportamental, obesidade e emagrecimento.</p>
-            </li>
-            <li class="area">
-              <img src="assets/img/alimentos/peixe.svg" alt="" width="200" height="200" />
-              <h3><a href="servicos.html#saude">Saúde e esporte</a></h3>
-              <p>Dislipidemias, nutrição esportiva e estética.</p>
-            </li>
-            <li class="area">
-              <img src="assets/img/alimentos/laranja.svg" alt="" width="200" height="200" />
-              <h3><a href="servicos.html#avaliacao">Avaliação nutricional</a></h3>
-              <p>Antropometria e exame de bioimpedância.</p>
-            </li>
-          </ul>
         </div>
       </section>
 
@@ -235,7 +252,7 @@
               <li>Doctor Saúde</li>
             </ul>
             <p>Também há atendimento particular. A cobertura varia conforme o contrato: confirme a do seu plano antes da consulta.</p>
-            <p><a href="https://wa.me/5513981580421?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20o%20meu%20plano%20cobre%20a%20consulta.">Consultar meu plano pelo WhatsApp</a></p>
+            <p><a class="link" href="https://wa.me/5513981580421?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20se%20o%20meu%20plano%20cobre%20a%20consulta.">Consultar meu plano pelo WhatsApp</a></p>
           </div>
           <div>
             <h2>Onde fica o consultório</h2>
@@ -243,7 +260,7 @@
               Rua Barão de Paranapiacaba, 233, <span class="junto">sala 605</span><br />
               Encruzilhada, Santos – SP
             </address>
-            <p><a href="contato.html#mapa">Ver no mapa</a></p>
+            <p><a class="link" href="contato.html#mapa">Ver no mapa</a></p>
           </div>
         </div>
       </section>
@@ -255,7 +272,7 @@
           <img src="assets/img/logo-branco.svg" alt="Nutrimm" width="1052" height="228" />
           <p>
             <strong>Marilene Lopes Mouta Mastros</strong><br />
-            Nutricionista, CRN 22507
+            Nutricionista, CRN-3 22507
           </p>
         </div>
         <address>
