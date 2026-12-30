@@ -38,6 +38,7 @@
   --texto: #12382c;
   --texto-suave: #40594f;
   --linha: #cfdcd5;
+  --sublinhado: #17804c; /* verde do logo, mais escuro para dar contraste */
 
   --titulo: "Gabarito", "Trebuchet MS", sans-serif;
   --corpo: "Atkinson Hyperlegible Next", Verdana, sans-serif;
@@ -126,7 +127,7 @@ a {
   color: inherit;
   text-decoration-thickness: 2px;
   text-underline-offset: 0.22em;
-  text-decoration-color: var(--folha);
+  text-decoration-color: var(--sublinhado);
 }
 a:hover {
   text-decoration-color: currentColor;
@@ -135,6 +136,21 @@ a:hover {
   outline: 3px solid var(--berinjela);
   outline-offset: 3px;
   box-shadow: 0 0 0 3px var(--branco);
+}
+/* sublinhado dos links sobre fundo escuro e sobre o amarelo */
+.filosofia a,
+.trajetoria a {
+  text-decoration-color: var(--folha);
+}
+.dica a,
+.trilha a,
+.pular {
+  text-decoration-color: currentColor;
+}
+/* link solto, com altura confortável para o toque */
+.link {
+  display: inline-block;
+  padding-block: 10px;
 }
 .limite {
   width: min(100% - 2 * var(--margem), var(--largura));
@@ -286,6 +302,16 @@ a:hover {
   padding: 40px 40px 40px
     max(var(--margem), calc((100vw - var(--largura)) / 2));
 }
+/* linha pequena acima da frase principal, dentro do mesmo título */
+.chapeu {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--acao);
+  font-size: clamp(1.25rem, 1.7vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
 .capa-acoes {
   display: flex;
   flex-wrap: wrap;
@@ -352,12 +378,14 @@ a:hover {
   margin-bottom: auto;
   color: var(--texto-suave);
 }
-.painel-legenda h2 {
-  font-size: clamp(1.7rem, 2.9vw, 2.9rem);
-}
 .painel-legenda p {
   font-size: clamp(1rem, 1.25vw, 1.2rem);
   line-height: 1.4;
+}
+
+.painel-legenda .painel-nome {
+  font: 700 clamp(1.7rem, 2.9vw, 2.9rem)/1.06 var(--titulo);
+  letter-spacing: -0.01em;
 }
 
 .filosofia {
@@ -596,6 +624,43 @@ address {
   grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
   gap: 20px clamp(32px, 6vw, 88px);
   padding-block: 56px;
+}
+
+.consulta {
+  background: var(--rosa);
+}
+.etapas {
+  display: grid;
+  gap: 28px;
+  counter-reset: etapa;
+}
+.etapas li {
+  counter-increment: etapa;
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 6px 12px;
+}
+.etapas li::before {
+  content: counter(etapa);
+  grid-row: span 2;
+  color: var(--acao-escura);
+  font: 700 2.6rem/0.9 var(--titulo);
+}
+/* caminho da página: Serviços / nome do serviço */
+.trilha {
+  font: 500 1.0625rem/1.2 var(--titulo);
+}
+.trilha a {
+  display: inline-block;
+  padding-block: 10px;
+}
+.titulo-servico {
+  font-size: clamp(2.3rem, 3.8vw, 3.6rem);
+}
+.outros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
 }
 
 /* 9. DICAS */
@@ -1164,7 +1229,7 @@ input[aria-invalid="true"] {
     padding: 24px var(--margem);
     background: var(--abacate);
   }
-  .painel-legenda p {
+  .painel-legenda p:not(.painel-nome) {
     font-size: 1.125rem;
   }
   .area {

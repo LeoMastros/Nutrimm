@@ -1,5 +1,4 @@
-// Calculadoras educativas. Nada do que é digitado sai do aparelho.
-const ML_POR_KG = 36; // mililitros de água por quilo de peso
+// Calculadora educativa de IMC. Nada do que é digitado sai do aparelho.
 
 // Faixas de IMC da OMS para adultos
 const FAIXAS = [
@@ -28,6 +27,7 @@ function mostrarErro(resultado, campo, mensagem) {
   p.textContent = mensagem;
   resultado.append(p);
   campo.setAttribute("aria-invalid", "true");
+  campo.setAttribute("aria-describedby", resultado.id); // o leitor de tela lê o erro junto do campo
   campo.focus();
 }
 
@@ -40,8 +40,10 @@ document.querySelector("#form-imc").addEventListener("submit", (evento) => {
   const campoPeso = document.querySelector("#peso");
   const campoAltura = document.querySelector("#altura");
   const resultado = document.querySelector("#resultado-imc");
-  campoPeso.removeAttribute("aria-invalid");
-  campoAltura.removeAttribute("aria-invalid");
+  [campoPeso, campoAltura].forEach((campo) => {
+    campo.removeAttribute("aria-invalid");
+    campo.removeAttribute("aria-describedby");
+  });
 
   const peso = lerNumero(campoPeso);
   let altura = lerNumero(campoAltura);
@@ -68,22 +70,4 @@ document.querySelector("#form-imc").addEventListener("submit", (evento) => {
       <span>até 18,4</span><span>18,5 a 24,9</span><span>25 a 29,9</span><span>30 ou mais</span>
       <i style="left: ${posicao}%"></i>
     </div>`;
-});
-
-document.querySelector("#form-agua").addEventListener("submit", (evento) => {
-  evento.preventDefault();
-  const campoPeso = document.querySelector("#peso-agua");
-  const resultado = document.querySelector("#resultado-agua");
-  campoPeso.removeAttribute("aria-invalid");
-
-  const peso = lerNumero(campoPeso);
-  if (!pesoValido(peso)) {
-    mostrarErro(resultado, campoPeso, "Digite o peso em quilos, entre 30 e 300.");
-    return;
-  }
-
-  const litros = (peso * ML_POR_KG) / 1000;
-  resultado.innerHTML = `
-    <strong>${formatar(litros, 1)} litros</strong>
-    <p>Estimativa com ${ML_POR_KG} ml por quilo de peso.</p>`;
 });
